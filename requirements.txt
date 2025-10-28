@@ -1,0 +1,8 @@
+# Minimal requirements for MCP + CrewAI Weather Demo
+streamlit>=1.36
+requests>=2.31
+
+# CrewAI optional (app works without it, but enables agent flow)
+crewai>=0.28.0
+langchain>=0.1.0
+langchain-openai>=0.1.0
